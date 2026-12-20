@@ -1,16 +1,16 @@
-# NO-ANT + NO-CLOSEWEIGHT License (NANCL-1.0)
+# NO-ANT + NO-CLOSEWEIGHT License (NANCL-1.1)
 
 **English** | [简体中文](README.zh-CN.md)
 
-A source-available license for code and other works. NANCL-1.0 keeps the broad permission style of the MIT License, then adds three rules:
+A source-available license for code and other works. NANCL-1.1 keeps the broad permission style of the MIT License, then adds three rules:
 
 - **NO-ANT** — Anthropic, PBC and its ecosystem receive no license.
-- **NO-CLOSEWEIGHT** — AI technology companies that have not publicly released the full weights of their own frontier model within the last six months receive no license.
+- **NO-CLOSEWEIGHT** — AI technology companies whose current frontier model is not open-weight receive no license.
 - **Built Code** — new code built using the work must remain under the same license, so both exclusions travel downstream.
 
-> **Status.** NANCL-1.0 is a custom, source-available license. It is not the MIT License, is not OSI-approved open source, and has not been tested in court. This README is not legal advice.
+> **Status.** NANCL-1.1 is a custom, source-available license. It is not the MIT License, is not OSI-approved open source, and has not been tested in court. This README is not legal advice.
 
-> **Name and credit.** NANCL-1.0 is a modified fork of [MITNC-1.0 by The Shop](https://github.com/the-shop/mitnc). The upstream copyright notice is retained. This fork does not call itself `MITNC` and does not reuse the `MITNC` SPDX identifier. It is not affiliated with or endorsed by The Shop.
+> **Name and credit.** NANCL-1.1 is a modified version of [MITNC-1.0 by The Shop](https://github.com/the-shop/mitnc). Credit to The Shop for the original license (copyright (c) 2026 The Shop). The Shop did not write, and does not endorse, this modified version. This version does not call itself `MITNC` and does not reuse the `MITNC` SPDX identifier.
 
 ## Quick answers
 
@@ -18,10 +18,10 @@ A source-available license for code and other works. NANCL-1.0 keeps the broad p
 | --- | --- |
 | Can I use it commercially? | Yes, if you are not an Excluded Party and you comply with the license. |
 | Is it OSI open source? | No. |
-| Must code built with it use NANCL? | Yes. Built Code must be licensed under NANCL-1.0. |
-| Does it ban every AI company? | No. It excludes AI technology companies that fail the six-month open-weights condition. |
+| Must code built with it use NANCL? | Yes. Built Code must be licensed under NANCL-1.1. |
+| Does it ban every AI company? | No. It excludes AI technology companies whose current frontier model is not open-weight. |
 | Can Anthropic ever qualify by opening weights? | No. NO-ANT is absolute. |
-| Can I fork and update the license? | Yes. Keep the upstream attribution and the exclusions, and use your own name and SPDX identifier. |
+| Can I fork and update the license? | Yes. Keep the upstream credit and the exclusions, and use your own name and SPDX identifier. |
 
 ## The three rules
 
@@ -35,17 +35,17 @@ No license of any kind is granted to an Anthropic Excluded Party. Opening model 
 
 An **AI Technology Company** is a legal entity whose principal or material business or mission includes researching, developing, training, releasing, deploying, distributing, or commercially providing AI models, foundation models, generative AI systems, AI agents, or AI services. Affiliates, successors, and assigns are included. A company that merely uses AI tools in its own operations is not, for that reason alone, an AI Technology Company.
 
-Such a company is a **Restricted AI Technology Company** unless it satisfies the **Frontier Open-Weights Condition**:
+Such a company is a **Restricted AI Technology Company** unless it satisfies the **Open-Frontier Condition**:
 
-- It, or an affiliate, publicly released the **complete trained weights** of a **Frontier Model** developed by it or its affiliate;
-- the release happened within the **six calendar months immediately before the act of use**;
-- the weights are downloadable by the public without payment or individual negotiation, under an **Open-Weight License** that permits use, reproduction, modification, and redistribution, including commercial use;
-- the weights **remain publicly available** under that license; and
-- the model was the company's most advanced general-purpose model of its type at the time the weights were released.
+- its **current Frontier Model** is the most advanced general-purpose model that it or an affiliate has publicly released, announced, or deployed;
+- the **complete trained weights** of that current Frontier Model are publicly downloadable without payment or individual negotiation, under an **Open-Weight License** that permits use, reproduction, modification, and redistribution, including commercial use;
+- the released weights are the weights of the Frontier Model itself and **remain publicly available** under that license.
+
+The test is applied at the date of each use and is not a one-time eligibility determination. If the company later announces, releases, or deploys a more advanced Frontier Model whose weights are not open, the company loses permission for future use even if an older model's weights remain public. If the released weights stop being publicly available, permission also ends. A later open-weight release of the then-current Frontier Model can restore permission prospectively.
 
 An API, hosted service, model card, benchmark, evaluation result, training code, adapter, or smaller or distilled model does not satisfy the condition. The complete weights of the frontier model itself must be released.
 
-Permission for a qualifying AI Technology Company is limited and non-vested. The condition must be satisfied for **each act of use**. If the six-month window expires or the weights stop being publicly available, permission ends automatically for future use. A later qualifying release can restore permission prospectively; it does not excuse earlier non-compliant use.
+Permission for a qualifying AI Technology Company is limited and non-vested. The condition must be satisfied for **each act of use**. A later qualifying release does not excuse earlier non-compliant use.
 
 ### 3. Built Code propagation
 
@@ -57,55 +57,58 @@ Permission for a qualifying AI Technology Company is limited and non-vested. The
 
 New code with no literal copy of the Work is included. Work built using Built Code is also Built Code, recursively.
 
-Every licensee that creates or develops Built Code must license it under NANCL-1.0 without changing, waiving, or narrowing NO-ANT or NO-CLOSEWEIGHT. The license and copyright notice must accompany every copy or distribution. Downstream recipients receive Built Code under NANCL-1.0 and are bound by both exclusions. Corporate structure, separate licenses, repository boundaries, contracts, or technical restrictions cannot be used to avoid this.
+Every licensee that creates or develops Built Code must license it under NANCL-1.1 without changing, waiving, or narrowing NO-ANT or NO-CLOSEWEIGHT. The license and copyright notice must accompany every copy or distribution. Downstream recipients receive Built Code under NANCL-1.1 and are bound by both exclusions. Corporate structure, separate licenses, repository boundaries, contracts, or technical restrictions cannot be used to avoid this.
 
 Pre-existing independent code that is merely aggregated with Built Code is not pulled in, provided it is not linked to, incorporated into, or used to build the Built Code. If it is linked or incorporated, it is Built Code.
 
-NANCL-1.0 does not add a separate obligation to publish source code. It requires Built Code to be licensed under NANCL-1.0 and the license text to accompany copies.
+NANCL-1.1 does not add a separate obligation to publish source code. It requires Built Code to be licensed under NANCL-1.1 and the license text to accompany copies.
 
 ## Apply NANCL to a project
 
-1. Copy [`LICENSE.md`](LICENSE.md) to the root of your repository. Keep the upstream notices. Add your own project copyright line if you are applying the license to your own work.
+1. Copy [`LICENSE.md`](LICENSE.md) to the root of your repository. Keep the upstream credit. Add your own project copyright line if you are applying the license to your own work.
 2. Add an SPDX header to source files:
 
    ```text
-   SPDX-License-Identifier: LicenseRef-NANCL-1.0
+   SPDX-License-Identifier: LicenseRef-NANCL-1.1
    ```
 
 3. Link to `LICENSE.md` from your README and package metadata.
 4. Do not describe the project as MIT-licensed or OSI open source.
 5. If your package registry requires a standard license identifier, use `SEE LICENSE IN LICENSE.md` and ship `LICENSE.md`. GitHub will likely show the license as “Other”.
 
-`LicenseRef-NANCL-1.0` is a custom SPDX license reference. It is not on the SPDX License List.
+`LicenseRef-NANCL-1.1` is a custom SPDX license reference. It is not on the SPDX License List.
 
 ## Forking and renaming
 
 Yes: you can fork and update the license. The upstream project is itself a license text intended to be copied into other repositories, and its README documents copying it with a changed copyright line.
 
-For a public fork of NANCL-1.0:
+For a public fork of NANCL-1.1:
 
-- keep the upstream copyright and attribution;
+- keep the upstream credit and attribution;
 - keep NO-ANT, NO-CLOSEWEIGHT, and the Built Code propagation rule in the derivative license;
 - use a new name, version, and SPDX identifier if you materially modify it;
 - do not call your fork `MITNC` or reuse the `MITNC` SPDX identifier;
 - do not imply that The Shop or the upstream project endorses your fork;
-- state that your license is a modified fork of MITNC-1.0 / NANCL-1.0.
+- state that your license is a modified version of MITNC-1.0 / NANCL-1.1.
 
 The `MITNC` name and identifier are used by the upstream project. Renaming a fork avoids confusion about which license terms apply.
 
 ## FAQ
 
 **Does every project that imports this code become NANCL?**
-If it links to, incorporates, wraps, calls, or is built using the Work, it is Built Code and must be licensed under NANCL-1.0. Merely aggregating separate, independent code is not enough; that exception is narrow.
+If it links to, incorporates, wraps, calls, or is built using the Work, it is Built Code and must be licensed under NANCL-1.1. Merely aggregating separate, independent code is not enough; that exception is narrow.
 
 **Do I have to publish my application's source code?**
-NANCL-1.0 does not impose a separate source-publication requirement. It does require Built Code to be licensed under NANCL-1.0 and requires the license and notice to accompany copies. Check your own distribution obligations before shipping.
+NANCL-1.1 does not impose a separate source-publication requirement. It does require Built Code to be licensed under NANCL-1.1 and requires the license and notice to accompany copies. Check your own distribution obligations before shipping.
 
 **Can I combine NANCL code with GPL or another open-source license?**
-NANCL-1.0 is not OSI open source and adds subject-matter and user-based restrictions. It may be incompatible with licenses that forbid additional restrictions. Review the combination before distributing.
+NANCL-1.1 is not OSI open source and adds subject-matter and user-based restrictions. It may be incompatible with licenses that forbid additional restrictions. Review the combination before distributing.
 
 **What happens if an AI company opens weights, then closes them?**
-Permission is tested at the date of each use. If the weights are no longer publicly available, or the six-month window has expired, there is no permission for future use.
+Permission is tested at the date of each use. If its current frontier model is closed or the weights are no longer publicly available, there is no permission for future use. An older open model does not keep the company qualified.
+
+**What if it releases a stronger closed model?**
+It becomes a Restricted AI Technology Company for future use, even if the older model's weights remain public. Opening the then-current frontier model can restore permission prospectively.
 
 **What if Anthropic opens a frontier model?**
 NO-ANT still applies. Anthropic remains an Excluded Party.
@@ -115,14 +118,14 @@ No. The enforceability of exclusions aimed at categories of users and of the Bui
 
 ## Files
 
-- [`LICENSE.md`](LICENSE.md) — NANCL-1.0 license text.
+- [`LICENSE.md`](LICENSE.md) — NANCL-1.1 license text.
 - [`README.md`](README.md) — this file.
 - [`README.zh-CN.md`](README.zh-CN.md) — Chinese version.
 
 ## Credits
 
-- Upstream license: [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) by The Shop.
+Credit to The Shop for the original [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) (copyright (c) 2026 The Shop). NANCL-1.1 was not written or endorsed by The Shop.
+
 - Base permission text: MIT-style terms.
-- This fork's modifications: NANCL contributors.
 
 This project is independent of The Shop and is not endorsed by it.

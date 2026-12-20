@@ -1,12 +1,11 @@
-NO-ANT + NO-CLOSEWEIGHT License (NANCL-1.0)
-SPDX-License-Identifier: LicenseRef-NANCL-1.0
+NO-ANT + NO-CLOSEWEIGHT License (NANCL-1.1)
+SPDX-License-Identifier: LicenseRef-NANCL-1.1
 
-Copyright (c) 2026 The Shop
-Copyright (c) 2026 NANCL contributors
-
-This license is a modified fork of the MIT + NO CLAUDE License
-(MITNC-1.0) by The Shop (https://github.com/the-shop/mitnc). The
-MITNC name and SPDX identifier are not used to identify this license.
+Upstream credit: this license is a modified version of the MIT + NO CLAUDE
+License (MITNC-1.0) by The Shop (https://github.com/the-shop/mitnc).
+Copyright (c) 2026 The Shop for the original license. The Shop did not
+write, and does not endorse, this modified version. The MITNC name and
+SPDX identifier are not used to identify this license.
 
 Permission is hereby granted, free of charge, to any person or entity —
 EXCEPT any Excluded Party defined below — obtaining a copy of this
@@ -83,19 +82,17 @@ is furnished to do so, subject to the following conditions:
        non-commercial purposes.
 
    (e) "Frontier Model" means a general-purpose AI model developed by
-       the AI Technology Company or an Affiliate that, at the time its
-       weights are publicly released, is the most advanced general-purpose
-       model of its type that the company or its Affiliate has publicly
-       released or publicly announced, as documented in the company's
-       public model card, technical report, release announcement, or other
-       public materials. A model is not a Frontier Model if it is a
-       fine-tune, distillation, adapter, or other derivative of a
-       third-party model.
+       the AI Technology Company or an Affiliate that, as of the date of
+       the relevant act of use, is the most advanced general-purpose model
+       that the company or its Affiliate has publicly released, publicly
+       announced, or deployed, as documented in the company's public model
+       card, technical report, release announcement, or other public
+       materials. A model is not a Frontier Model if it is a fine-tune,
+       distillation, adapter, or other derivative of a third-party model.
 
-   (f) "Qualifying Open-Weight Release" means the public release by an
-       AI Technology Company or an Affiliate of the complete trained
-       weights of a Frontier Model developed by that company or an
-       Affiliate, where:
+   (f) "Open-Weight Release" means the public release by an AI Technology
+       Company or an Affiliate of the complete trained weights of a
+       Frontier Model developed by that company or an Affiliate, where:
 
        (i)   the weights are available for download by any member of the
              public without payment or individual negotiation, subject
@@ -110,60 +107,64 @@ is furnished to do so, subject to the following conditions:
              smaller or derivative model, and the complete trained weights
              of the Frontier Model itself are released.
 
-   (g) "Frontier Open-Weights Condition" means that, as of the date of the
+   (g) "Open-Frontier Condition" means that, as of the date of the
        relevant act of use, the AI Technology Company or an Affiliate has
-       made at least one Qualifying Open-Weight Release within the
-       preceding six (6) calendar months, and the released weights remain
-       publicly available under the Open-Weight License as of that date.
+       made an Open-Weight Release of the company's current Frontier Model,
+       and the released weights remain publicly available under the
+       Open-Weight License as of that date. The company's current Frontier
+       Model is the Frontier Model that is most advanced as of that date.
+       If two or more models are tied as the most advanced, this condition
+       must be satisfied for each of them.
 
    (h) "Restricted AI Technology Company" means any AI Technology Company
-       that does not satisfy the Frontier Open-Weights Condition as of the
-       date of the relevant act of use.
+       that does not satisfy the Open-Frontier Condition as of the date of
+       the relevant act of use.
 
    (i) "Excluded Party" means any Anthropic Excluded Party or Restricted
        AI Technology Company.
 
 2.2 NO-ANT Exclusion (Anthropic). This Section 2.2 is the "NO-ANT
    Exclusion." The exclusion of Anthropic Excluded Parties is absolute.
-   No Qualifying Open-Weight Release, and no other provision of this
+   No open-weight release of any model, and no other provision of this
    license, waives, suspends, conditions, or limits the exclusion of any
    Anthropic Excluded Party.
 
-2.3 NO-CLOSEWEIGHT Exclusion (AI Technology Companies); Limited
-   Open-Weights Exception. This Section 2.3 is the "NO-CLOSEWEIGHT
+2.3 NO-CLOSEWEIGHT Exclusion (AI Technology Companies); Conditional
+   Open-Frontier Exception. This Section 2.3 is the "NO-CLOSEWEIGHT
    Exclusion."
 
    (a) No license, permission, or right of any kind is granted to any
        Restricted AI Technology Company.
 
-   (b) An AI Technology Company that satisfies the Frontier Open-Weights
-       Condition may use the Work only while that condition remains
-       satisfied and only in compliance with this license. Satisfaction of
-       the condition is a condition precedent to, and a continuing
-       condition of, permission to use the Work; it must be satisfied for
-       each act of use and is not a one-time eligibility determination.
+   (b) An AI Technology Company that satisfies the Open-Frontier Condition
+       may use the Work only while that condition remains satisfied and
+       only in compliance with this license. Satisfaction of the condition
+       is a condition precedent to, and a continuing condition of,
+       permission to use the Work; it must be satisfied for each act of use
+       and is not a one-time eligibility determination.
 
    (c) Permission under this Section 2.3 is:
 
        (i)   conditional and non-vested;
 
        (ii)  limited to the AI Technology Company and those of its
-             Affiliates that also satisfy the Frontier Open-Weights
-             Condition; and
+             Affiliates that also satisfy the Open-Frontier Condition; and
 
        (iii) automatically terminated, without notice, for future acts of
-             use when the applicable six-month period expires or the
-             released weights cease to be publicly available under the
-             Open-Weight License.
+             use when the Open-Frontier Condition ceases to be satisfied,
+             including when the company or an Affiliate publicly releases,
+             announces, or deploys a more advanced Frontier Model whose
+             complete weights are not publicly available under an
+             Open-Weight License, or when the released weights cease to be
+             publicly available under that license.
 
-   (d) A later Qualifying Open-Weight Release may restore permission
-       prospectively, but does not cure, excuse, or retroactively
-       authorize any use during a period in which the Frontier
-       Open-Weights Condition was not satisfied.
+   (d) A later Open-Weight Release of the then-current Frontier Model may
+       restore permission prospectively, but does not cure, excuse, or
+       retroactively authorize any use during a period in which the
+       Open-Frontier Condition was not satisfied.
 
    (e) The AI Technology Company bears the burden of demonstrating that
-       it satisfies the Frontier Open-Weights Condition for each act of
-       use.
+       it satisfies the Open-Frontier Condition for each act of use.
 
 2.4 Excluded Uses. All rights are reserved against any Excluded Party
    with respect to accessing, copying, crawling, scraping, indexing,
@@ -184,9 +185,9 @@ is furnished to do so, subject to the following conditions:
        derived from either to an Excluded Party.
 
    (b) No AI Technology Company may use the Work through an Affiliate,
-       contractor, agent, or other intermediary to avoid the Frontier
-       Open-Weights Condition. Any such use is a breach of this license by
-       that AI Technology Company.
+       contractor, agent, or other intermediary to avoid the Open-Frontier
+       Condition. Any such use is a breach of this license by that AI
+       Technology Company.
 
    (c) Merely hosting or publishing the Work on a public repository or
        website does not breach this Section 2.5.
@@ -200,7 +201,7 @@ is furnished to do so, subject to the following conditions:
        on, evaluate on, distill from, or otherwise use the Work. An AI
        Technology Company may not rely on this Section 2.5(d) to use the
        Work through an Affiliate, contractor, agent, or other intermediary
-       to avoid the Frontier Open-Weights Condition.
+       to avoid the Open-Frontier Condition.
 
 2.6 Termination and Severability.
 
